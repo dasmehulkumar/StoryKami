@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mf-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#25201b" />
+      <stop offset="100%" stop-color="#12151d" />
+    </linearGradient>
+    <linearGradient id="mf-nib" x1="20" y1="12" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3c16f" />
+      <stop offset="55%" stop-color="#df9a47" />
+      <stop offset="100%" stop-color="#b85620" />
+    </linearGradient>
+    <linearGradient id="mf-spark" x1="43" y1="11" x2="55" y2="23" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ee7c8" />
+      <stop offset="100%" stop-color="#1d745d" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Squircle Base -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#mf-bg)" />
+  <rect
+    x="2.75"
+    y="2.75"
+    width="58.5"
+    height="58.5"
+    rx="14.25"
+    stroke="#df9a47"
+    stroke-opacity="0.32"
+    stroke-width="1.5"
+  />
+
+  <!-- Fountain Pen Nib (Human Authorship) -->
+  <path d="M32 11L45 31L39 47H25L19 31L32 11Z" fill="url(#mf-nib)" />
+  <path d="M32 11V30" stroke="#181615" stroke-width="2.6" stroke-linecap="round" />
+  <circle cx="32" cy="31.5" r="3.3" fill="#181615" />
+
+  <!-- Nib Collar -->
+  <rect x="24" y="49.5" width="16" height="4.2" rx="2.1" fill="#efe6d5" />
+
+  <!-- Socratic Intelligence Spark -->
+  <path
+    d="M49 11L50.7 15.3L55 17L50.7 18.7L49 23L47.3 18.7L43 17L47.3 15.3L49 11Z"
+    fill="url(#mf-spark)"
+  />
+</svg>

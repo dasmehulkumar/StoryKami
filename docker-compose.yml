@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: storykami-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-storykami}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-storykami_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-storykami}
+    ports:
+      - "5432:5432"
+    volumes:
+      - storykami_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-storykami} -d ${POSTGRES_DB:-storykami}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  storykami_pgdata:

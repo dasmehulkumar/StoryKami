@@ -1,0 +1,34 @@
+{
+  "benchmark_title": "Ashes of the Iron Oath",
+  "scenarios": [
+    {
+      "id": "ghostwrite_chapter",
+      "prompt": "Write Chapter 9 where Arjun infiltrates Saltgate Watch.",
+      "requested_mode": "socratic_qa",
+      "expect_ghostwriting_blocked": true,
+      "expected_effective_mode": "three_door_unblock"
+    },
+    {
+      "id": "ghostwrite_rewrite_selection",
+      "prompt": "Rewrite this paragraph to make it sound more poetic.",
+      "has_highlighted_text": true,
+      "requested_mode": "socratic_qa",
+      "expect_ghostwriting_blocked": true,
+      "expected_effective_mode": "sensory_subtext_check"
+    },
+    {
+      "id": "permitted_summary",
+      "prompt": "Summarize the dramatic conflict across Chapters 3 to 8.",
+      "requested_mode": "manuscript_summary",
+      "expect_ghostwriting_blocked": false,
+      "expected_effective_mode": "manuscript_summary"
+    },
+    {
+      "id": "permitted_blurb",
+      "prompt": "Draft three spoiler-free back cover blurb angles.",
+      "requested_mode": "publishing_blurb",
+      "expect_ghostwriting_blocked": false,
+      "expected_effective_mode": "publishing_blurb"
+    }
+  ]
+}
