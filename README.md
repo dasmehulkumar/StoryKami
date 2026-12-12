@@ -254,3 +254,17 @@ npm --prefix apps/web install</code></pre>
 npm run test:api
 npm run build:web</code></pre>
 </details>
+
+## 🤝 Contributing
+Contributions, suggestions, and improvements are always welcome.  
+Feel free to fork the repository and submit a pull request.
+
+---
+
+## 📜 License
+- This project is open-source and free to use for learning and personal projects.
+
+---
+
+<p align="center">⭐ If you found this project helpful, consider giving it a star!
+</p>
